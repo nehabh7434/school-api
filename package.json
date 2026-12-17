@@ -1,0 +1,35 @@
+{
+  "name": "school-api",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "jest --runInBand"
+  },
+  "keywords": [],
+  "author": "Neha Bharti",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "dotenv": "^16.5.0",
+    "express": "^4.21.2",
+    "express-async-errors": "^3.1.1",
+    "joi": "^17.9.2",
+    "mysql2": "^3.14.1",
+    "pino": "^8.18.0",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.0",
+    "uuid": "^9.0.0",
+    "bullmq": "^2.4.0",
+    "multer": "^1.4.5-lts.1",
+    "csv-parse": "^5.4.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^6.3.4"
+  },
+  "optionalDependencies": {
+    "ioredis": "^5.3.2"
+  }
+}
