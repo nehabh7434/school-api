@@ -21,7 +21,7 @@ function hashToken(token) {
   return crypto.createHash('sha256').update(token).digest('hex');
 }
 
-async function register({ email, password, role }) {
+async function register({ email, password }) {
   const existing = await userRepo.getUserByEmail(email);
   if (existing) {
     const err = new Error('User already exists');
@@ -30,7 +30,7 @@ async function register({ email, password, role }) {
   }
   const salt = await bcrypt.genSalt(10);
   const password_hash = await bcrypt.hash(password, salt);
-  const id = await userRepo.createUser({ email, password_hash, role });
+  const id = await userRepo.createUser({ email, password_hash, role: 'viewer' });
   return { id, email };
 }
 

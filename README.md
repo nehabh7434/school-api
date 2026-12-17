@@ -11,7 +11,7 @@ A Node.js REST API for managing schools, user authentication, and asynchronous C
 - Search schools by distance using latitude and longitude, with radius filtering and pagination.
 - Create, retrieve, and update school records. Updates use version numbers to detect conflicting changes.
 - Register and authenticate users with JWT access tokens and rotating refresh tokens.
-- Protect school write operations with `admin` and `editor` role checks. Public registration currently accepts a requested role, so restrict registration before production use.
+- Protect school write operations with `admin` and `editor` role checks.
 - Cache school details and nearby-search results in Redis.
 - Import schools from CSV files using BullMQ workers and Redis.
 - Validate API input and run tests with Jest and Supertest.
